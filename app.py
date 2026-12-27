@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, request, jsonify
 
 app = Flask(__name__)
@@ -12,11 +13,13 @@ def subscribe():
     """Handles the hero section email subscription form."""
     # In a real application, you would save the email to a database
     # or a mailing list service here.
-    email = request.form.get("email")
+    email = request.form.get("email", "").strip()
+    if "@" not in email:
+        return jsonify({"message": "Please enter a valid email."}), 400
     print(f"New subscription from: {email}") # Server-side log
     # Return a success response to the client
     return jsonify({"message": "Thank you for subscribing!"}), 200
 
 if __name__ == "__main__":
-    app.run(debug=True, port=10000)
+    app.run(port=int(os.getenv("PORT", 10000)), debug=os.getenv("FLASK_DEBUG") == "1")
 

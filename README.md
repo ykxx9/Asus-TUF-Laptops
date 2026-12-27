@@ -1,21 +1,28 @@
-# ASUS TUF Laptops — Product Landing Page
+# ASUS TUF Laptops Landing Page
 
-A product showcase landing page for ASUS TUF laptops served with Flask.
+A product landing page I made to practise layout and styling.
 
 ## Features
-- Product highlights (design, performance, battery life, military-grade durability)
-- Hero email subscription form (`/subscribe`)
 
-## Tech Stack
-- Python
-- Flask
-- Gunicorn
-- HTML / CSS
+- Sections for design, performance, battery and durability
+- Email subscribe form
 
-## How to Run
+## Built with
+
+HTML, CSS, Flask
+
+## Run locally
+
 ```bash
+git clone https://github.com/ykxx9/Asus-TUF-Laptops.git
+cd Asus-TUF-Laptops
 pip install -r requirements.txt
 python app.py
 ```
 
-Open `http://127.0.0.1:10000` in your browser.
+Then open http://127.0.0.1:10000
+
+## Good to know
+
+- A student project, not affiliated with ASUS.
+- Subscriptions are only printed in the server log, not stored.
