@@ -1,5 +1,9 @@
 # ASUS TUF Laptops Landing Page
 
+**Live demo:** https://asus-tuf-laptops.onrender.com
+
+_Hosted on Render's free plan, so the first load can take about a minute._
+
 A product landing page I made to practise layout and styling.
 
 ## Features
